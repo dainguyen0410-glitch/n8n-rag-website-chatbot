@@ -1,0 +1,11 @@
+# Secrets and local config – never commit
+.env
+*.env
+credentials*.json
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
