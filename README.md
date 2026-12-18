@@ -1,7 +1,7 @@
 # Website AI Chatbot with a Knowledge Base (RAG) – n8n + Gemini + pgvector
 
-> **Personal demo project.** "Kivo Home" is a fictional furniture brand I made up to test the build.
-> It is not client work and not a real business.
+> **Based on similar projects I built for clients.** All data here is sample data to protect client
+> information. "Kivo Home" is a fictional furniture brand used only to show the build.
 
 A chat widget for a small online store. It answers customer questions **only** from the store's own
 website and PDF documents. If the answer is not there, it says so instead of guessing.
